@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-11-28T17:59:52.719312",
+    "last_updated": "2026-11-28T23:36:25.585277",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.103"
@@ -593,7 +593,7 @@
     "p_max": 680,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-11-28T17:59:52.718567",
+    "calculation_timestamp": "2026-11-28T23:36:25.584250",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -2271,17 +2271,17 @@
       "description_preview": "- 45m easy, full conversation"
     },
     {
-      "id": 157493407,
+      "id": 161756636,
       "date": "2026-12-10",
-      "name": "Easy run (down week)",
+      "name": "TEST: Aerobic drift (60 min steady)",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 9,
-      "duration_hours": 0.33,
-      "duration_formatted": "20m",
+      "planned_tss": 5,
+      "duration_hours": 1.28,
+      "duration_formatted": "1h17m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- 20m 60-83% LTHR"
+      "description_preview": "Treadmill, 1% incline. Pick a speed where HR settles ~145-150 (about 6.3-6.5 mph), then DO NOT change it.\nWarm up\n- 12m 60-83% LTHR"
     },
     {
       "id": 157493408,
