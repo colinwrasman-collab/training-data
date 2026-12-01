@@ -1,0 +1,146 @@
+[
+ {
+  "date": "2026-12-14",
+  "type": "Run",
+  "name": "Intervals 6x1",
+  "description": "Warm up\n- 15m 60-83% LTHR\n\nMain set 6x\n- 1m 6:00-6:25/mi Pace\n- 1m easy jog (5 mph)\n\nCool down\n- 10m 60-83% LTHR"
+ },
+ {
+  "date": "2026-12-15",
+  "type": "Ride",
+  "name": "Sweet spot 3x10 (75 min)",
+  "description": "Warm up\n- 15m 55-70%\n\nMain set 3x\n- 10m 88-93%\n- 5m 55-65%\n\nCool down\n- 15m 55-70%"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "Ride",
+  "name": "Easy spin 45",
+  "description": "- 45m 55-70%"
+ },
+ {
+  "date": "2026-12-17",
+  "type": "Run",
+  "name": "Tempo 3x5",
+  "description": "Warm up\n- 10m 60-83% LTHR\n\nMain set 3x\n- 90s 7:00-7:20/mi Pace\n- 3m30s 92-96% LTHR\n- 1m easy jog\n\nCool down\n- 5m 60-83% LTHR"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "Ride",
+  "name": "Brick ride 90",
+  "description": "- 90m 55-70%"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "Run",
+  "name": "Brick run 15",
+  "description": "- 15m 60-83% LTHR off the bike"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "Run",
+  "name": "Long run 35",
+  "description": "- 35m 60-83% LTHR"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "Run",
+  "name": "Intervals 7x1",
+  "description": "Warm up\n- 15m 60-83% LTHR\n\nMain set 7x\n- 1m 6:00-6:25/mi Pace\n- 1m easy jog (5 mph)\n\nCool down\n- 10m 60-83% LTHR"
+ },
+ {
+  "date": "2026-12-22",
+  "type": "Ride",
+  "name": "Sweet spot 3x12 (80 min)",
+  "description": "Warm up\n- 15m 55-70%\n\nMain set 3x\n- 12m 88-93%\n- 4m 55-65%\n\nCool down\n- 17m 55-70%"
+ },
+ {
+  "date": "2026-12-24",
+  "type": "Run",
+  "name": "Tempo 3x6 (travel)",
+  "description": "Warm up\n- 10m 60-83% LTHR\n\nMain set 3x\n- 90s 7:00-7:20/mi Pace\n- 4m30s 92-96% LTHR\n- 1m easy jog\n\nCool down\n- 5m 60-83% LTHR"
+ },
+ {
+  "date": "2026-12-26",
+  "type": "Run",
+  "name": "Easy run 30 (optional, travel)",
+  "description": "- 30m 60-83% LTHR"
+ },
+ {
+  "date": "2026-12-27",
+  "type": "Run",
+  "name": "Long run 40 (travel)",
+  "description": "- 40m 60-83% LTHR"
+ },
+ {
+  "date": "2026-12-28",
+  "type": "Run",
+  "name": "Easy run 25 (down week)",
+  "description": "- 25m 60-83% LTHR"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "Run",
+  "name": "Easy run 20 (down week)",
+  "description": "- 20m 60-83% LTHR"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "Ride",
+  "name": "Brick ride 60 (down week)",
+  "description": "- 60m 55-70%"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "Run",
+  "name": "Brick run 15 (down week)",
+  "description": "- 15m 60-83% LTHR off the bike"
+ },
+ {
+  "date": "2027-01-03",
+  "type": "Run",
+  "name": "Long run 30 (down week)",
+  "description": "- 30m 60-83% LTHR"
+ },
+ {
+  "date": "2027-01-04",
+  "type": "Run",
+  "name": "Intervals 8x1",
+  "description": "Warm up\n- 15m 60-83% LTHR\n\nMain set 8x\n- 1m 6:00-6:25/mi Pace\n- 1m easy jog (5 mph)\n\nCool down\n- 10m 60-83% LTHR"
+ },
+ {
+  "date": "2027-01-05",
+  "type": "Ride",
+  "name": "Sweet spot 2x20 (90 min)",
+  "description": "Warm up\n- 15m 55-70%\n\nMain set 2x\n- 20m 88-93%\n- 5m 55-65%\n\nCool down\n- 25m 55-70%"
+ },
+ {
+  "date": "2027-01-06",
+  "type": "Ride",
+  "name": "Easy spin 60",
+  "description": "- 60m 55-70%"
+ },
+ {
+  "date": "2027-01-07",
+  "type": "Run",
+  "name": "Tempo 2x10",
+  "description": "Warm up\n- 10m 60-83% LTHR\n\nMain set 2x\n- 90s 7:00-7:20/mi Pace\n- 8m30s 92-96% LTHR\n- 2m easy jog\n\nCool down\n- 5m 60-83% LTHR"
+ },
+ {
+  "date": "2027-01-09",
+  "type": "Ride",
+  "name": "Brick ride 110",
+  "description": "- 110m 55-70%"
+ },
+ {
+  "date": "2027-01-09",
+  "type": "Run",
+  "name": "Brick run 20",
+  "description": "- 20m 60-83% LTHR off the bike"
+ },
+ {
+  "date": "2027-01-10",
+  "type": "Run",
+  "name": "Long run 45",
+  "description": "- 45m 60-83% LTHR"
+ }
+]
