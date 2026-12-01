@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:52:51.479915",
+  "generated_at": "2026-12-01T22:19:59.386548",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1403,6 +1403,27 @@
           "max_hr": 141,
           "avg_cadence": 78.0,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i217042204",
+      "date": "2026-12-01",
+      "type": "VirtualRide",
+      "name": "Easy ride",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 4565,
+          "avg_power": 141,
+          "max_power": 329,
+          "avg_hr": 126,
+          "max_hr": 157,
+          "avg_cadence": 73.44707,
+          "zone": 2,
+          "training_load": 50.637253,
+          "decoupling": 6.208325
         }
       ]
     }
