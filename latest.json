@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-02T17:44:03.703157",
+    "last_updated": "2026-12-03T19:04:13.671575",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.103"
@@ -129,7 +129,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -8.8
+        "value": -5.7
       }
     },
     "signal_summary": {
@@ -152,7 +152,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-18",
-    "age_days": 45,
+    "age_days": 46,
     "total_months": 18,
     "history_confidence": "high"
   },
@@ -190,11 +190,11 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 18.15,
-      "atl": 27.0,
-      "tsb": -8.85,
+      "ctl": 17.72,
+      "atl": 23.41,
+      "tsb": -5.69,
       "ramp_rate": 0.01,
-      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
+      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
       "eftp": 180.9,
@@ -388,12 +388,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-05",
-          "end": "2026-12-02"
+          "start": "2026-11-06",
+          "end": "2026-12-03"
         },
         "previous_window": {
-          "start": "2026-10-08",
-          "end": "2026-11-04"
+          "start": "2026-10-09",
+          "end": "2026-11-05"
         },
         "anchors": null,
         "rotation_index": null,
@@ -402,12 +402,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-05",
-          "end": "2026-12-02"
+          "start": "2026-11-06",
+          "end": "2026-12-03"
         },
         "previous_window": {
-          "start": "2026-10-08",
-          "end": "2026-11-04"
+          "start": "2026-10-09",
+          "end": "2026-11-05"
         },
         "anchors": {
           "60s": {
@@ -437,8 +437,8 @@
       "sustainability_profile": {
         "window": {
           "days": 42,
-          "start": "2026-10-22",
-          "end": "2026-12-02"
+          "start": "2026-10-23",
+          "end": "2026-12-03"
         },
         "weight_kg": 78.0,
         "weight_source": "athlete_profile",
@@ -532,21 +532,22 @@
           "coverage_ratio": 0.86,
           "ftp_used": 230,
           "w_prime_used": 15195,
-          "ftp_staleness_days": 227,
+          "ftp_staleness_days": 228,
           "model_trust_note": "CP/W' model (P=CP+W'/t) is primary for durations \u226420min where W' contribution is meaningful. Coggan duration factors (Allen & Coggan, 3rd ed.) are the established reference for \u226560min. 30min is the crossover zone where both apply. model_divergence_pct = (actual - CP_model) / CP_model \u00d7 100. Positive divergence at short durations may indicate strong anaerobic capacity or stale W' value. Indoor MMP is typically 3-5% lower than outdoor (cooling, motivation) \u2014 source flag indicates which environment produced each anchor."
         }
       },
       "dfa_a1_profile": null
     },
-    "consistency_index": 0.33,
+    "consistency_index": 0.25,
     "consistency_details": {
-      "planned_days": 3,
+      "planned_days": 4,
       "completed_days": 1,
       "matched_days": 1,
       "planned_dates": [
         "2026-11-28",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-03"
       ],
       "completed_dates": [
         "2026-12-01"
@@ -604,13 +605,13 @@
     "p_max": 680,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-02T17:44:03.702568",
+    "calculation_timestamp": "2026-12-03T19:04:13.670669",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
       "activities_7d": 5,
       "activities_28d": 27,
-      "planned_workouts_7d": 4,
+      "planned_workouts_7d": 5,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 0
@@ -1315,7 +1316,7 @@
           "z7_time": 0
         }
       },
-      "has_intervals": true,
+      "has_intervals": false,
       "has_dfa": false
     },
     {
@@ -1961,45 +1962,6 @@
   ],
   "wellness_data": [
     {
-      "date": "2026-11-26",
-      "weight_kg": null,
-      "resting_hr": null,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": null,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
-    {
       "date": "2026-11-27",
       "weight_kg": null,
       "resting_hr": null,
@@ -2232,6 +2194,45 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": null
+    },
+    {
+      "date": "2026-12-03",
+      "weight_kg": null,
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": null,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
     }
   ],
   "planned_workouts": [
@@ -2311,7 +2312,7 @@
       "duration_formatted": "1h17m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Treadmill, 1% incline. Pick a speed where HR settles ~145-150 (about 6.3-6.5 mph), then DO NOT change it.\nWarm up\n- 12m 60-83% LTHR"
+      "description": "Treadmill, 1% incline. Pick a speed where HR settles ~145-150 (about 6.3-6.5 mph), then DO NOT change it.\n\nWarm up\n- 12m 60-83% LTHR\n\nTest\n- 60m steady, same speed the whole time\n\nCool down\n- 5m easy"
     },
     {
       "id": 157493408,
