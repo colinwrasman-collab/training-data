@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:03:26.689881",
+  "generated_at": "2026-12-07T22:17:04.035923",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1621,6 +1621,148 @@
           "zone": 2,
           "training_load": 11.707205,
           "decoupling": 0.3603178
+        }
+      ]
+    },
+    {
+      "activity_id": "i219691861",
+      "date": "2026-12-07",
+      "type": "Run",
+      "name": "Fort Collins - TEST: Mile time trial",
+      "interval_summary": [
+        "2x 9m36s 137bpm",
+        "1x 5m51s 140bpm",
+        "1x 21s 148bpm",
+        "4x 40s 169bpm",
+        "3x 20s 166bpm",
+        "1x 6m19s 175bpm",
+        "1x 7s 139bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "576s@137bpm75rpm",
+          "duration_secs": 550,
+          "avg_hr": 135,
+          "max_hr": 160,
+          "avg_cadence": 80.66182,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "351s@140bpm79rpm",
+          "duration_secs": 351,
+          "avg_hr": 140,
+          "max_hr": 148,
+          "avg_cadence": 78.894585,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "21s@148bpm90rpm",
+          "duration_secs": 21,
+          "avg_hr": 148,
+          "max_hr": 159,
+          "avg_cadence": 90.28571,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "40s@169bpm69rpm",
+          "duration_secs": 39,
+          "avg_hr": 167,
+          "max_hr": 171,
+          "avg_cadence": 80.25641,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "20s@166bpm86rpm",
+          "duration_secs": 20,
+          "avg_hr": 166,
+          "max_hr": 172,
+          "avg_cadence": 81.95,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "40s@169bpm69rpm",
+          "duration_secs": 40,
+          "avg_hr": 168,
+          "max_hr": 174,
+          "avg_cadence": 66.325,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "20s@166bpm86rpm",
+          "duration_secs": 20,
+          "avg_hr": 165,
+          "max_hr": 172,
+          "avg_cadence": 88.0,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "40s@169bpm69rpm",
+          "duration_secs": 40,
+          "avg_hr": 168,
+          "max_hr": 174,
+          "avg_cadence": 65.55,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "20s@166bpm86rpm",
+          "duration_secs": 20,
+          "avg_hr": 167,
+          "max_hr": 176,
+          "avg_cadence": 88.35,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "40s@169bpm69rpm",
+          "duration_secs": 40,
+          "avg_hr": 172,
+          "max_hr": 180,
+          "avg_cadence": 65.325,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "379s@175bpm83rpm",
+          "duration_secs": 379,
+          "avg_hr": 175,
+          "max_hr": 185,
+          "avg_cadence": 83.234825,
+          "zone": 5
+        },
+        {
+          "type": "WORK",
+          "label": "576s@137bpm75rpm",
+          "duration_secs": 601,
+          "avg_hr": 139,
+          "max_hr": 180,
+          "avg_cadence": 68.951744,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "7s@139bpm79rpm",
+          "duration_secs": 7,
+          "avg_hr": 139,
+          "max_hr": 140,
+          "avg_cadence": 79.0,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 137,
+          "max_hr": 137,
+          "avg_cadence": 79.0,
+          "zone": 1
         }
       ]
     }
