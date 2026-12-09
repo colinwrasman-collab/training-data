@@ -135,7 +135,7 @@
   "date": "2026-12-10",
   "type": "Run",
   "name": "TEST: Aerobic drift (60 min steady)",
-  "description": "Treadmill, 1% incline. Pick a speed where HR settles ~145-150 (about 6.3-6.5 mph), then DO NOT change it.\n\nWarm up\n- 12m 60-83% LTHR\n\nTest\n- 60m steady, same speed the whole time\n\nCool down\n- 5m easy"
+  "description": "Treadmill, 2% incline (same as your other treadmill runs). Pick a speed where HR settles ~145-150 (about 6.0-6.3 mph), then DO NOT change it.\n\nWarm up\n- 12m 60-83% LTHR\n\nTest\n- 60m steady, same speed the whole time\n\nCool down\n- 5m easy"
  },
  {
   "date": "2026-12-12",
