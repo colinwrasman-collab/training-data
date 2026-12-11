@@ -20,8 +20,8 @@
  {
   "date": "2026-12-17",
   "type": "Run",
-  "name": "Tempo 3x5",
-  "description": "Warm up\n- 10m 60-83% LTHR\n\nMain set 3x\n- 90s 7:00-7:20/mi Pace\n- 3m30s 92-96% LTHR\n- 1m easy jog\n\nCool down\n- 5m 60-83% LTHR"
+  "name": "Aerobic run 35",
+  "description": "Top of easy: HR 138-145, never above 145. Steady, conversational.\n\n- 35m 79-83% LTHR"
  },
  {
   "date": "2026-12-19",
@@ -56,8 +56,8 @@
  {
   "date": "2026-12-24",
   "type": "Run",
-  "name": "Tempo 3x6 (travel)",
-  "description": "Warm up\n- 10m 60-83% LTHR\n\nMain set 3x\n- 90s 7:00-7:20/mi Pace\n- 4m30s 92-96% LTHR\n- 1m easy jog\n\nCool down\n- 5m 60-83% LTHR"
+  "name": "Aerobic run 40 (travel)",
+  "description": "Top of easy: HR 138-145, never above 145. Steady, conversational.\n\n- 40m 79-83% LTHR"
  },
  {
   "date": "2026-12-26",
@@ -122,8 +122,8 @@
  {
   "date": "2027-01-07",
   "type": "Run",
-  "name": "Tempo 2x10",
-  "description": "Warm up\n- 10m 60-83% LTHR\n\nMain set 2x\n- 90s 7:00-7:20/mi Pace\n- 8m30s 92-96% LTHR\n- 2m easy jog\n\nCool down\n- 5m 60-83% LTHR"
+  "name": "Aerobic run 45",
+  "description": "Top of easy: HR 138-145, never above 145. Steady, conversational.\n\n- 45m 79-83% LTHR"
  },
  {
   "date": "2027-01-09",
