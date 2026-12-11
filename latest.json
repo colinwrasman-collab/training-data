@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-11T02:47:40.883488",
+    "last_updated": "2026-12-11T11:02:48.671699",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.103"
@@ -561,7 +561,7 @@
           "current_week_hard_days_completed": 0,
           "current_week_hard_days_total": 0,
           "race_proximity": null,
-          "next_week_load": 0.73,
+          "next_week_load": 0.7,
           "plan_coverage_current_week": 0.29,
           "plan_coverage_next_week": 1.0
         },
@@ -596,7 +596,7 @@
     "p_max": 680,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-11T02:47:40.882747",
+    "calculation_timestamp": "2026-12-11T11:02:48.670963",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -2371,17 +2371,17 @@
       "description": "- 45m 55-70%"
     },
     {
-      "id": 163225432,
+      "id": 167093880,
       "date": "2026-12-17",
-      "name": "Tempo 3x5",
+      "name": "Aerobic run 35",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 28,
-      "duration_hours": 0.55,
-      "duration_formatted": "33m",
+      "planned_tss": 25,
+      "duration_hours": 0.58,
+      "duration_formatted": "35m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Warm up\n- 10m 60-83% LTHR\n\nMain set 3x\n- 90s 7:00-7:20/mi Pace\n- 3m30s 92-96% LTHR\n- 1m easy jog\n\nCool down\n- 5m 60-83% LTHR"
+      "description": "Top of easy: HR 138-145, never above 145. Steady, conversational.\n\n- 35m 79-83% LTHR"
     },
     {
       "id": 163225433,
@@ -2447,17 +2447,17 @@
       "has_terrain": false
     },
     {
-      "id": 163225438,
+      "id": 167093881,
       "date": "2026-12-24",
-      "name": "Tempo 3x6 (travel)",
+      "name": "Aerobic run 40 (travel)",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 32,
-      "duration_hours": 0.6,
-      "duration_formatted": "36m",
+      "planned_tss": 29,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Warm up\n- 10m 60-83% LTHR\nMain set 3x"
+      "description_preview": "Top of easy: HR 138-145, never above 145. Steady, conversational.\n- 40m 79-83% LTHR"
     },
     {
       "id": 163225440,
@@ -2588,17 +2588,17 @@
       "description_preview": "- 60m 55-70%"
     },
     {
-      "id": 163225460,
+      "id": 167093882,
       "date": "2027-01-07",
-      "name": "Tempo 2x10",
+      "name": "Aerobic run 45",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 34,
-      "duration_hours": 0.65,
-      "duration_formatted": "39m",
+      "planned_tss": 33,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Warm up\n- 10m 60-83% LTHR\nMain set 2x"
+      "description_preview": "Top of easy: HR 138-145, never above 145. Steady, conversational.\n- 45m 79-83% LTHR"
     },
     {
       "id": 163225461,
