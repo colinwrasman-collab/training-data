@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:11:42.535123",
+  "generated_at": "2026-12-12T19:44:15.597443",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -2188,6 +2188,46 @@
           "zone": 1,
           "training_load": 6.710355,
           "decoupling": -2.017938
+        }
+      ]
+    },
+    {
+      "activity_id": "i221823937",
+      "date": "2026-12-12",
+      "type": "Run",
+      "name": "Fort Collins - Brick run (down week)",
+      "interval_summary": [
+        "1x 9m18s 136bpm",
+        "1x 5m43s 142bpm",
+        "1x 2s 144bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "558s@136bpm80rpm",
+          "duration_secs": 558,
+          "avg_hr": 136,
+          "max_hr": 149,
+          "avg_cadence": 79.956985,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "343s@142bpm79rpm",
+          "duration_secs": 343,
+          "avg_hr": 142,
+          "max_hr": 149,
+          "avg_cadence": 79.25365,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "2s@144bpm78rpm",
+          "duration_secs": 2,
+          "avg_hr": 144,
+          "max_hr": 144,
+          "avg_cadence": 78.0,
+          "zone": 1
         }
       ]
     }
