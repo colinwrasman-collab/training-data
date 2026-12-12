@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:12:28.367439",
+  "generated_at": "2026-12-12T17:11:42.535123",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -2140,6 +2140,54 @@
           "avg_hr": 142,
           "max_hr": 165,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i221808942",
+      "date": "2026-12-12",
+      "type": "VirtualRide",
+      "name": "TEST: 20-min FTP",
+      "interval_summary": [
+        "1x 19m7s 208w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1273,
+          "avg_power": 146,
+          "max_power": 417,
+          "avg_hr": 129,
+          "max_hr": 154,
+          "avg_cadence": 76.82168,
+          "zone": 2,
+          "training_load": 15.241374,
+          "decoupling": 3.0997934
+        },
+        {
+          "type": "WORK",
+          "label": "1147s@208w80rpm",
+          "duration_secs": 1147,
+          "avg_power": 208,
+          "max_power": 344,
+          "avg_hr": 166,
+          "max_hr": 175,
+          "avg_cadence": 80.37663,
+          "zone": 4,
+          "training_load": 26.308605,
+          "decoupling": 8.011385
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 655,
+          "avg_power": 124,
+          "max_power": 316,
+          "avg_hr": 144,
+          "max_hr": 177,
+          "avg_cadence": 71.58778,
+          "zone": 1,
+          "training_load": 6.710355,
+          "decoupling": -2.017938
         }
       ]
     }
