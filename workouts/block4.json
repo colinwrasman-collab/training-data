@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2027-01-11",
+  "type": "Run",
+  "name": "Threshold 4x5",
+  "description": "Threshold reps: comfortably hard, HR 160-167 by the end of each rep, never above 170. Treadmill guide ~8.2-8.5 mph at 2%.\n\nWarm up\n- 15m 60-83% LTHR\n\nMain set 4x\n- 5m 92-96% LTHR\n- 90s easy jog (5 mph)\n\nCool down\n- 10m 60-83% LTHR"
+ },
+ {
+  "date": "2027-01-12",
+  "type": "Ride",
+  "name": "Sweet spot 3x15 (100 min)",
+  "description": "Warm up\n- 15m 55-70%\n\nMain set 3x\n- 15m 88-93%\n- 5m 55-65%\n\nCool down\n- 25m 55-70%"
+ },
+ {
+  "date": "2027-01-13",
+  "type": "Ride",
+  "name": "Easy spin 75",
+  "description": "- 75m 55-70%"
+ },
+ {
+  "date": "2027-01-14",
+  "type": "Run",
+  "name": "Aerobic run 45",
+  "description": "Top of easy: HR 138-145, never above 145. Steady, conversational.\n\n- 45m 79-83% LTHR"
+ },
+ {
+  "date": "2027-01-16",
+  "type": "Ride",
+  "name": "Long ride 135",
+  "description": "Easy, full conversation. Fuel from the first 20 min: aim for 60 g carbs per hour.\n\n- 135m 55-70%"
+ },
+ {
+  "date": "2027-01-16",
+  "type": "Run",
+  "name": "Brick run 20",
+  "description": "- 20m 60-83% LTHR off the bike"
+ },
+ {
+  "date": "2027-01-17",
+  "type": "Run",
+  "name": "Long run 50",
+  "description": "- 50m 60-83% LTHR"
+ },
+ {
+  "date": "2027-01-18",
+  "type": "Run",
+  "name": "Threshold 3x8",
+  "description": "Threshold reps: comfortably hard, HR 160-167 by the end of each rep, never above 170. Treadmill guide ~8.2-8.5 mph at 2%.\n\nWarm up\n- 15m 60-83% LTHR\n\nMain set 3x\n- 8m 92-96% LTHR\n- 2m easy jog (5 mph)\n\nCool down\n- 10m 60-83% LTHR"
+ },
+ {
+  "date": "2027-01-19",
+  "type": "Ride",
+  "name": "Sweet spot 2x25 (105 min)",
+  "description": "Warm up\n- 15m 55-70%\n\nMain set 2x\n- 25m 88-93%\n- 5m 55-65%\n\nCool down\n- 30m 55-70%"
+ },
+ {
+  "date": "2027-01-20",
+  "type": "Ride",
+  "name": "Easy spin 75",
+  "description": "- 75m 55-70%"
+ },
+ {
+  "date": "2027-01-21",
+  "type": "Run",
+  "name": "Aerobic run 50",
+  "description": "Top of easy: HR 138-145, never above 145. Steady, conversational.\n\n- 50m 79-83% LTHR"
+ },
+ {
+  "date": "2027-01-23",
+  "type": "Ride",
+  "name": "Long ride 150",
+  "description": "Easy, full conversation. Fuel from the first 20 min: aim for 60-70 g carbs per hour.\n\n- 150m 55-70%"
+ },
+ {
+  "date": "2027-01-23",
+  "type": "Run",
+  "name": "Brick run 20",
+  "description": "- 20m 60-83% LTHR off the bike"
+ },
+ {
+  "date": "2027-01-24",
+  "type": "Run",
+  "name": "Long run 55",
+  "description": "- 55m 60-83% LTHR"
+ },
+ {
+  "date": "2027-01-25",
+  "type": "Run",
+  "name": "Easy run 25 (down week)",
+  "description": "- 25m 60-83% LTHR"
+ },
+ {
+  "date": "2027-01-26",
+  "type": "Ride",
+  "name": "Easy ride 60 (down week)",
+  "description": "- 60m 55-70%"
+ },
+ {
+  "date": "2027-01-27",
+  "type": "Ride",
+  "name": "Easy spin 40 (down week)",
+  "description": "After the swim test, or skip it.\n\n- 40m 55-65%"
+ },
+ {
+  "date": "2027-01-28",
+  "type": "Run",
+  "name": "TEST: 30-min run",
+  "description": "Flat route or treadmill at 2%. Run the 30 min as hard as you can hold evenly: start controlled, finish strong. Record avg pace and avg HR for the last 20 min (that HR is your run LTHR).\n\nWarm up\n- 15m 60-83% LTHR\n\nStrides 4x\n- 20s quick, relaxed\n- 40s walk/jog\n\n- 3m easy\n\nTest\n- 30m all-out, even effort\n\nCool down\n- 10m 60-83% LTHR"
+ },
+ {
+  "date": "2027-01-30",
+  "type": "Ride",
+  "name": "TEST: 20-min FTP",
+  "description": "Warm up\n- 15m easy\n- 3x 1m hard / 1m easy\n- 5m easy\n\nTest\n- 20m all-out, evenly paced\n\nCool down\n- 10m easy"
+ },
+ {
+  "date": "2027-01-30",
+  "type": "Run",
+  "name": "Brick run 15 (down week)",
+  "description": "- 15m 60-83% LTHR off the bike"
+ },
+ {
+  "date": "2027-01-31",
+  "type": "Run",
+  "name": "Long run 40 (down week)",
+  "description": "- 40m 60-83% LTHR"
+ }
+]
