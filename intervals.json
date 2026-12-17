@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:19:37.552865",
+  "generated_at": "2026-12-17T20:42:14.148640",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -2434,6 +2434,27 @@
           "avg_hr": 147,
           "max_hr": 152,
           "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i224153673",
+      "date": "2026-12-17",
+      "type": "VirtualRide",
+      "name": "Zwift - Tour Of Tewit Well in Yorkshire",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2714,
+          "avg_power": 140,
+          "max_power": 451,
+          "avg_hr": 127,
+          "max_hr": 143,
+          "avg_cadence": 82.04532,
+          "zone": 2,
+          "training_load": 39.96655,
+          "decoupling": 2.47314
         }
       ]
     }
