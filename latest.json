@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-18T16:38:25.206756",
+    "last_updated": "2026-12-18T17:57:25.351881",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.103"
@@ -118,13 +118,13 @@
         "value_yesterday": null
       },
       "tsb": {
-        "status": "amber",
-        "value": -15.2
+        "status": "green",
+        "value": -12.9
       }
     },
     "signal_summary": {
-      "green": 1,
-      "amber": 1,
+      "green": 2,
+      "amber": 0,
       "red": 0,
       "unavailable": 4
     },
@@ -136,7 +136,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 1 green, 1 amber (threshold 2), 0 red. Note: 4 signals unavailable \u2014 limited data.",
+    "reason": "P3 green light. 2 green, 0 amber (threshold 2), 0 red. Note: 4 signals unavailable \u2014 limited data.",
     "alarm_refs": []
   },
   "history": {
@@ -186,10 +186,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 25.29,
-      "atl": 40.53,
-      "tsb": -15.24,
-      "ramp_rate": 2.73,
+      "ctl": 24.72,
+      "atl": 37.64,
+      "tsb": -12.92,
+      "ramp_rate": 2.16,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -534,17 +534,15 @@
       },
       "dfa_a1_profile": null
     },
-    "consistency_index": 0.6,
+    "consistency_index": 0.67,
     "consistency_details": {
-      "planned_days": 5,
+      "planned_days": 3,
       "completed_days": 3,
-      "matched_days": 3,
+      "matched_days": 2,
       "planned_dates": [
         "2026-12-12",
-        "2026-12-14",
         "2026-12-15",
-        "2026-12-16",
-        "2026-12-17"
+        "2026-12-16"
       ],
       "completed_dates": [
         "2026-12-12",
@@ -604,13 +602,13 @@
     "p_max": 680,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-18T16:38:25.205913",
+    "calculation_timestamp": "2026-12-18T17:57:25.350798",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
       "activities_7d": 9,
       "activities_28d": 29,
-      "planned_workouts_7d": 6,
+      "planned_workouts_7d": 4,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 241
@@ -2456,9 +2454,9 @@
       "description": "Warm up\n- 15m 55-70%\n\nMain set 3x\n- 12m 88-93%\n- 4m 55-65%\n\nCool down\n- 17m 55-70%"
     },
     {
-      "id": 167093881,
-      "date": "2026-12-24",
-      "name": "Aerobic run 40 (travel)",
+      "id": 170589968,
+      "date": "2026-12-23",
+      "name": "Aerobic run 40",
       "type": "WORKOUT",
       "sport_type": "Run",
       "planned_tss": 29,
@@ -2466,12 +2464,12 @@
       "duration_formatted": "40m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Top of easy: HR 138-145, never above 145. Steady, conversational.\n\n- 40m 79-83% LTHR"
+      "description": "Top of easy: HR 138-145, never above 145. Steady, conversational. After work, then Gym B (moved up from Thursday; you fly Thursday morning).\n\n- 40m 79-83% LTHR"
     },
     {
-      "id": 163225440,
+      "id": 170589969,
       "date": "2026-12-26",
-      "name": "Easy run 30 (optional, travel)",
+      "name": "Easy run 30 (down week, Portland)",
       "type": "WORKOUT",
       "sport_type": "Run",
       "planned_tss": 14,
@@ -2479,25 +2477,25 @@
       "duration_formatted": "30m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- 30m 60-83% LTHR"
+      "description_preview": "Sea level: go by heart rate, not pace.\n- 30m 60-83% LTHR"
     },
     {
-      "id": 163225442,
+      "id": 170589970,
       "date": "2026-12-27",
-      "name": "Long run 40 (travel)",
+      "name": "Long run 35 (down week, Portland)",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 18,
-      "duration_hours": 0.67,
-      "duration_formatted": "40m",
+      "planned_tss": 16,
+      "duration_hours": 0.58,
+      "duration_formatted": "35m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- 40m 60-83% LTHR"
+      "description_preview": "- 35m 60-83% LTHR"
     },
     {
-      "id": 163225444,
+      "id": 170589971,
       "date": "2026-12-28",
-      "name": "Easy run 25 (down week)",
+      "name": "Easy run 25 (down week, Portland)",
       "type": "WORKOUT",
       "sport_type": "Run",
       "planned_tss": 11,
@@ -2508,35 +2506,60 @@
       "description_preview": "- 25m 60-83% LTHR"
     },
     {
-      "id": 163225446,
-      "date": "2026-12-31",
-      "name": "Easy run 20 (down week)",
-      "type": "WORKOUT",
-      "sport_type": "Run",
-      "planned_tss": 9,
-      "duration_hours": 0.33,
-      "duration_formatted": "20m",
-      "workout_summary": null,
-      "has_terrain": false,
-      "description_preview": "- 20m 60-83% LTHR"
-    },
-    {
-      "id": 163225448,
-      "date": "2027-01-02",
-      "name": "Brick ride 60 (down week)",
+      "id": 170589972,
+      "date": "2026-12-30",
+      "name": "Easy spin 45 (optional, after flying home)",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 39,
-      "duration_hours": 1.0,
-      "duration_formatted": "1h",
+      "planned_tss": 27,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- 60m 55-70%"
+      "description_preview": "- 45m 55-65%"
     },
     {
-      "id": 163225450,
+      "id": 170589973,
+      "date": "2026-12-31",
+      "name": "Aerobic run 40 (Silverthorne)",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 29,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Everything feels harder up there; that's expected. Treadmill is fine. HR 138-145; the pace will be slower than at home.\n- 40m 79-83% LTHR"
+    },
+    {
+      "id": 170589974,
+      "date": "2027-01-01",
+      "name": "Sweet spot 2x15 by HR (Silverthorne)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": null,
+      "duration_hours": 1.08,
+      "duration_formatted": "1h5m",
+      "workout_summary": "15m | 2\u00d715m / 5m rec | 10m",
+      "has_terrain": false
+    },
+    {
+      "id": 170589975,
       "date": "2027-01-02",
-      "name": "Brick run 15 (down week)",
+      "name": "Brick ride 90 (Silverthorne)",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": null,
+      "duration_hours": 1.5,
+      "duration_formatted": "1h30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Everything feels harder up there; that's expected. Spin bike, easy, full conversation. Eat ~60 g carbs per hour.\n- 90m easy"
+    },
+    {
+      "id": 170589976,
+      "date": "2027-01-02",
+      "name": "Brick run 15 (Silverthorne)",
       "type": "WORKOUT",
       "sport_type": "Run",
       "planned_tss": 7,
@@ -2544,20 +2567,20 @@
       "duration_formatted": "15m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- 15m 60-83% LTHR off the bike"
+      "description_preview": "Straight off the bike, easy. Treadmill is fine.\n- 15m 60-83% LTHR"
     },
     {
-      "id": 163225452,
+      "id": 170589978,
       "date": "2027-01-03",
-      "name": "Long run 30 (down week)",
+      "name": "Long run 45",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 14,
-      "duration_hours": 0.5,
-      "duration_formatted": "30m",
+      "planned_tss": 20,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- 30m 60-83% LTHR"
+      "description_preview": "Back home.\n- 45m 60-83% LTHR"
     },
     {
       "id": 163225454,
@@ -2879,12 +2902,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 38,
-    "success": 9,
-    "patternA": 9,
+    "attempted": 40,
+    "success": 10,
+    "patternA": 10,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 29
+    "bail_no_match": 30
   },
   "weekly_summary": {
     "total_training_hours": 6.04,
