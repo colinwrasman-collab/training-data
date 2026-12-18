@@ -54,52 +54,64 @@
   "description": "Warm up\n- 15m 55-70%\n\nMain set 3x\n- 12m 88-93%\n- 4m 55-65%\n\nCool down\n- 17m 55-70%"
  },
  {
-  "date": "2026-12-24",
+  "date": "2026-12-23",
   "type": "Run",
-  "name": "Aerobic run 40 (travel)",
-  "description": "Top of easy: HR 138-145, never above 145. Steady, conversational.\n\n- 40m 79-83% LTHR"
+  "name": "Aerobic run 40",
+  "description": "Top of easy: HR 138-145, never above 145. Steady, conversational. After work, then Gym B (moved up from Thursday; you fly Thursday morning).\n\n- 40m 79-83% LTHR"
  },
  {
   "date": "2026-12-26",
   "type": "Run",
-  "name": "Easy run 30 (optional, travel)",
-  "description": "- 30m 60-83% LTHR"
+  "name": "Easy run 30 (down week, Portland)",
+  "description": "Sea level: go by heart rate, not pace.\n\n- 30m 60-83% LTHR"
  },
  {
   "date": "2026-12-27",
   "type": "Run",
-  "name": "Long run 40 (travel)",
-  "description": "- 40m 60-83% LTHR"
+  "name": "Long run 35 (down week, Portland)",
+  "description": "- 35m 60-83% LTHR"
  },
  {
   "date": "2026-12-28",
   "type": "Run",
-  "name": "Easy run 25 (down week)",
+  "name": "Easy run 25 (down week, Portland)",
   "description": "- 25m 60-83% LTHR"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "Ride",
+  "name": "Easy spin 45 (optional, after flying home)",
+  "description": "- 45m 55-65%"
  },
  {
   "date": "2026-12-31",
   "type": "Run",
-  "name": "Easy run 20 (down week)",
-  "description": "- 20m 60-83% LTHR"
+  "name": "Aerobic run 40 (Silverthorne)",
+  "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Everything feels harder up there; that's expected. Treadmill is fine. HR 138-145; the pace will be slower than at home.\n\n- 40m 79-83% LTHR"
+ },
+ {
+  "date": "2027-01-01",
+  "type": "Ride",
+  "name": "Sweet spot 2x15 by HR (Silverthorne)",
+  "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Everything feels harder up there; that's expected. Rec center spin bike. Main sets comfortably hard: HR about 145-155, never above 160.\n\nWarm up\n- 15m easy\n\nMain set 2x\n- 15m comfortably hard\n- 5m easy\n\nCool down\n- 10m easy"
  },
  {
   "date": "2027-01-02",
   "type": "Ride",
-  "name": "Brick ride 60 (down week)",
-  "description": "- 60m 55-70%"
+  "name": "Brick ride 90 (Silverthorne)",
+  "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Everything feels harder up there; that's expected. Spin bike, easy, full conversation. Eat ~60 g carbs per hour.\n\n- 90m easy"
  },
  {
   "date": "2027-01-02",
   "type": "Run",
-  "name": "Brick run 15 (down week)",
-  "description": "- 15m 60-83% LTHR off the bike"
+  "name": "Brick run 15 (Silverthorne)",
+  "description": "Straight off the bike, easy. Treadmill is fine.\n\n- 15m 60-83% LTHR"
  },
  {
   "date": "2027-01-03",
   "type": "Run",
-  "name": "Long run 30 (down week)",
-  "description": "- 30m 60-83% LTHR"
+  "name": "Long run 45",
+  "description": "Back home.\n\n- 45m 60-83% LTHR"
  },
  {
   "date": "2027-01-04",
