@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:43:48.766740",
+  "generated_at": "2026-12-19T19:20:45.194962",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -2364,6 +2364,67 @@
           "avg_hr": 135,
           "max_hr": 147,
           "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i225009990",
+      "date": "2026-12-19",
+      "type": "Run",
+      "name": "Fort Collins - Brick run 15",
+      "interval_summary": [
+        "1x 9m8s 140bpm",
+        "1x 5m53s 144bpm",
+        "1x 16s 137bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "548s@140bpm81rpm",
+          "duration_secs": 548,
+          "avg_hr": 140,
+          "max_hr": 148,
+          "avg_cadence": 80.850365,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "353s@144bpm79rpm",
+          "duration_secs": 353,
+          "avg_hr": 144,
+          "max_hr": 149,
+          "avg_cadence": 79.453255,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "16s@137bpm79rpm",
+          "duration_secs": 16,
+          "avg_hr": 137,
+          "max_hr": 138,
+          "avg_cadence": 79.0625,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i225001704",
+      "date": "2026-12-19",
+      "type": "VirtualRide",
+      "name": "Brick ride 90",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 5411,
+          "avg_power": 123,
+          "max_power": 293,
+          "avg_hr": 121,
+          "max_hr": 144,
+          "avg_cadence": 77.90963,
+          "zone": 2,
+          "training_load": 58.327236,
+          "decoupling": 4.104064
         }
       ]
     }
