@@ -1,31 +1,10 @@
 {
-  "generated_at": "2026-12-22T22:49:35.158682",
+  "generated_at": "2026-12-23T03:08:59.541245",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i220189144",
-      "date": "2026-12-08",
-      "type": "VirtualRide",
-      "name": "Easy ride (down week)",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2800,
-          "avg_power": 145,
-          "max_power": 281,
-          "avg_hr": 123,
-          "max_hr": 137,
-          "avg_cadence": 79.53988,
-          "zone": 2,
-          "training_load": 30.840822,
-          "decoupling": 0.89427227
-        }
-      ]
-    },
     {
       "activity_id": "i220392615",
       "date": "2026-12-09",
