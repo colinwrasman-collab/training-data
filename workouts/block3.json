@@ -72,6 +72,12 @@
   "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Replaces the aerobic run while running is paused.\n\n- 45m easy"
  },
  {
+  "date": "2026-12-31",
+  "type": "Ride",
+  "name": "Easy spin 45 (Silverthorne)",
+  "description": "Running paused while the shins settle. Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Easy, full conversation.\n\n- 45m easy"
+ },
+ {
   "date": "2027-01-01",
   "type": "Ride",
   "name": "Sweet spot 2x15 by HR (Silverthorne)",
@@ -80,14 +86,20 @@
  {
   "date": "2027-01-02",
   "type": "Ride",
-  "name": "Long ride 105 (Silverthorne, no run)",
-  "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Spin bike, easy, full conversation. Eat ~60 g carbs per hour. Running is paused for the shin.\n\n- 105m easy"
+  "name": "Long ride 90 (Silverthorne)",
+  "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Spin bike, easy (no brick run while running is paused), full conversation. Eat ~60 g carbs per hour. Running is paused for the shin.\n\n- 105m easy"
  },
  {
   "date": "2027-01-03",
   "type": "Ride",
   "name": "Easy ride 75 (home)",
   "description": "Replaces the long run while running is paused. Easy, full conversation.\n\n- 75m 55-70%"
+ },
+ {
+  "date": "2027-01-03",
+  "type": "Ride",
+  "name": "Long ride 120 (easy)",
+  "description": "Replaces the long run while running is paused. Easy, full conversation. Eat ~60 g carbs per hour.\n\n- 120m 55-70%"
  },
  {
   "date": "2027-01-04",
