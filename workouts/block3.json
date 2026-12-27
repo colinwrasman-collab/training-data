@@ -60,24 +60,6 @@
   "description": "Moved from Wednesday. Top of easy: HR 138-145, never above 145. Portland is at sea level: go by heart rate, not pace (it will feel quicker than home).\n\n- 40m 79-83% LTHR"
  },
  {
-  "date": "2026-12-26",
-  "type": "Run",
-  "name": "Easy run 30 (down week, Portland)",
-  "description": "Sea level: go by heart rate, not pace.\n\n- 30m 60-83% LTHR"
- },
- {
-  "date": "2026-12-27",
-  "type": "Run",
-  "name": "Long run 35 (down week, Portland)",
-  "description": "- 35m 60-83% LTHR"
- },
- {
-  "date": "2026-12-28",
-  "type": "Run",
-  "name": "Easy run 25 (down week, Portland)",
-  "description": "- 25m 60-83% LTHR"
- },
- {
   "date": "2026-12-30",
   "type": "Ride",
   "name": "Easy spin 45 (optional, after flying home)",
@@ -85,9 +67,9 @@
  },
  {
   "date": "2026-12-31",
-  "type": "Run",
-  "name": "Aerobic run 40 (Silverthorne)",
-  "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Everything feels harder up there; that's expected. Treadmill is fine. HR 138-145; the pace will be slower than at home.\n\n- 40m 79-83% LTHR"
+  "type": "Ride",
+  "name": "Easy spin 45 (Silverthorne)",
+  "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Replaces the aerobic run while running is paused.\n\n- 45m easy"
  },
  {
   "date": "2027-01-01",
@@ -98,20 +80,14 @@
  {
   "date": "2027-01-02",
   "type": "Ride",
-  "name": "Brick ride 90 (Silverthorne)",
-  "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Everything feels harder up there; that's expected. Spin bike, easy, full conversation. Eat ~60 g carbs per hour.\n\n- 90m easy"
- },
- {
-  "date": "2027-01-02",
-  "type": "Run",
-  "name": "Brick run 15 (Silverthorne)",
-  "description": "Straight off the bike, easy. Treadmill is fine.\n\n- 15m 60-83% LTHR"
+  "name": "Long ride 105 (Silverthorne, no run)",
+  "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Spin bike, easy, full conversation. Eat ~60 g carbs per hour. Running is paused for the shin.\n\n- 105m easy"
  },
  {
   "date": "2027-01-03",
-  "type": "Run",
-  "name": "Long run 45",
-  "description": "Back home.\n\n- 45m 60-83% LTHR"
+  "type": "Ride",
+  "name": "Easy ride 75 (home)",
+  "description": "Replaces the long run while running is paused. Easy, full conversation.\n\n- 75m 55-70%"
  },
  {
   "date": "2027-01-04",
