@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-29T02:05:33.004331",
+    "last_updated": "2026-12-29T09:38:50.779141",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.103"
@@ -171,8 +171,8 @@
       "ctl": 25.06,
       "atl": 21.55,
       "tsb": 3.51,
-      "ramp_rate": -3.17,
-      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
+      "ramp_rate": -1.38,
+      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
       "eftp": 199.4,
@@ -544,11 +544,12 @@
     },
     "consistency_index": 0.0,
     "consistency_details": {
-      "planned_days": 1,
+      "planned_days": 2,
       "completed_days": 0,
       "matched_days": 0,
       "planned_dates": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-29"
       ],
       "completed_dates": []
     },
@@ -564,13 +565,13 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": null,
+          "planned_tss_delta": 0.38,
           "hard_sessions_planned": 1,
           "current_week_hard_days_completed": 0,
           "current_week_hard_days_total": 1,
           "race_proximity": null,
-          "next_week_load": 0.78,
-          "plan_coverage_current_week": 0.62,
+          "next_week_load": 0.54,
+          "plan_coverage_current_week": 1.0,
           "plan_coverage_next_week": 0.88
         },
         "data_quality": "good",
@@ -604,13 +605,13 @@
     "p_max": 678,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-29T02:05:33.003802",
+    "calculation_timestamp": "2026-12-29T09:38:50.778389",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
       "activities_7d": 2,
       "activities_28d": 29,
-      "planned_workouts_7d": 1,
+      "planned_workouts_7d": 2,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 241
@@ -2409,6 +2410,19 @@
   ],
   "planned_workouts": [
     {
+      "id": 175206629,
+      "date": "2026-12-29",
+      "name": "Easy run 20 (return)",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 9,
+      "duration_hours": 0.33,
+      "duration_formatted": "20m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Return from shin splints: easy, flat, soft surface or treadmill. Shin pain up to 3/10 that settles by tomorrow is OK; sharper than that, or worse the next morning, stop and walk home.\n\n- 20m 60-83% LTHR"
+    },
+    {
       "id": 170589972,
       "date": "2026-12-30",
       "name": "Easy spin 45 (optional, after flying home)",
@@ -2422,17 +2436,17 @@
       "description": "- 45m 55-65%"
     },
     {
-      "id": 174048517,
+      "id": 175206630,
       "date": "2026-12-31",
-      "name": "Easy spin 45 (Silverthorne)",
+      "name": "Easy run 25 (Silverthorne)",
       "type": "WORKOUT",
-      "sport_type": "Ride",
-      "planned_tss": null,
-      "duration_hours": 0.75,
-      "duration_formatted": "45m",
+      "sport_type": "Run",
+      "planned_tss": 11,
+      "duration_hours": 0.42,
+      "duration_formatted": "25m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Replaces the aerobic run while running is paused.\n\n- 45m easy"
+      "description": "Return from shin splints: easy, flat, soft surface or treadmill. Shin pain up to 3/10 that settles by tomorrow is OK; sharper than that, or worse the next morning, stop and walk home. ~9,000 ft: go by heart rate. Treadmill is fine.\n\n- 25m 60-83% LTHR"
     },
     {
       "id": 170589974,
@@ -2448,9 +2462,22 @@
       "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Everything feels harder up there; that's expected. Rec center spin bike. Main sets comfortably hard: HR about 145-155, never above 160.\n\nWarm up\n- 15m easy\n\nMain set 2x\n- 15m comfortably hard\n- 5m easy\n\nCool down\n- 10m easy"
     },
     {
-      "id": 174048518,
+      "id": 175206631,
       "date": "2027-01-02",
-      "name": "Long ride 105 (Silverthorne, no run)",
+      "name": "Brick run 10 (Silverthorne)",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 5,
+      "duration_hours": 0.17,
+      "duration_formatted": "10m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Return from shin splints: easy, flat, soft surface or treadmill. Shin pain up to 3/10 that settles by tomorrow is OK; sharper than that, or worse the next morning, stop and walk home. Straight off the bike.\n\n- 10m 60-83% LTHR"
+    },
+    {
+      "id": 175206801,
+      "date": "2027-01-02",
+      "name": "Long ride 105 (Silverthorne)",
       "type": "WORKOUT",
       "sport_type": "Ride",
       "planned_tss": null,
@@ -2458,7 +2485,7 @@
       "duration_formatted": "1h45m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Spin bike, easy, full conversation. Eat ~60 g carbs per hour. Running is paused for the shin.\n\n- 105m easy"
+      "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Spin bike, easy, full conversation. Eat ~60 g carbs per hour.\n\n- 105m easy"
     },
     {
       "id": 174048519,
@@ -2471,20 +2498,33 @@
       "duration_formatted": "1h15m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Replaces the long run while running is paused. Easy, full conversation.\n\n- 75m 55-70%"
+      "description": "Easy, full conversation.\n\n- 75m 55-70%"
     },
     {
-      "id": 171682222,
-      "date": "2027-01-04",
-      "name": "Threshold 5x3",
+      "id": 175206632,
+      "date": "2027-01-03",
+      "name": "Easy run 30",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 31,
-      "duration_hours": 0.75,
-      "duration_formatted": "45m",
-      "workout_summary": "15m @124bpm | 5\u00d73m @164bpm / 1m rec | 10m @124bpm",
+      "planned_tss": 14,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": null,
       "has_terrain": false,
-      "description": "Threshold reps: comfortably hard, HR 160-167 by the end of each rep, never above 170. Treadmill guide ~8.2-8.5 mph at 2%.\n\nWarm up\n- 15m 60-83% LTHR\n\nMain set 5x\n- 3m 92-96% LTHR\n- 1m easy jog (5 mph)\n\nCool down\n- 10m 60-83% LTHR"
+      "description": "Return from shin splints: easy, flat, soft surface or treadmill. Shin pain up to 3/10 that settles by tomorrow is OK; sharper than that, or worse the next morning, stop and walk home.\n\n- 30m 60-83% LTHR"
+    },
+    {
+      "id": 175206633,
+      "date": "2027-01-04",
+      "name": "Easy run 30 (threshold returns Jan 11)",
+      "type": "WORKOUT",
+      "sport_type": "Run",
+      "planned_tss": 14,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Return from shin splints: easy, flat, soft surface or treadmill. Shin pain up to 3/10 that settles by tomorrow is OK; sharper than that, or worse the next morning, stop and walk home. No hard running this week while the shins settle.\n\n- 30m 60-83% LTHR"
     },
     {
       "id": 163225456,
@@ -2513,17 +2553,17 @@
       "description_preview": "- 60m 55-70%"
     },
     {
-      "id": 167093882,
+      "id": 175206634,
       "date": "2027-01-07",
-      "name": "Aerobic run 45",
+      "name": "Aerobic run 35",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 33,
-      "duration_hours": 0.75,
-      "duration_formatted": "45m",
+      "planned_tss": 25,
+      "duration_hours": 0.58,
+      "duration_formatted": "35m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Top of easy: HR 138-145, never above 145. Steady, conversational.\n- 45m 79-83% LTHR"
+      "description_preview": "Top of easy: HR 138-145, never above 145. Return from shin splints: easy, flat, soft surface or treadmill. Shin pain up to 3/10 that settles by tomorrow is OK; sharper than that, or worse the next morning, stop and walk home.\n- 35m 79-83% LTHR"
     },
     {
       "id": 163225461,
@@ -2539,30 +2579,30 @@
       "description_preview": "- 110m 55-70%"
     },
     {
-      "id": 163225462,
+      "id": 175206635,
       "date": "2027-01-09",
-      "name": "Brick run 20",
+      "name": "Brick run 15",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 9,
-      "duration_hours": 0.33,
-      "duration_formatted": "20m",
+      "planned_tss": 7,
+      "duration_hours": 0.25,
+      "duration_formatted": "15m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- 20m 60-83% LTHR off the bike"
+      "description_preview": "Off the bike, easy.\n- 15m 60-83% LTHR off the bike"
     },
     {
-      "id": 163225463,
+      "id": 175206636,
       "date": "2027-01-10",
-      "name": "Long run 45",
+      "name": "Long run 40",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 20,
-      "duration_hours": 0.75,
-      "duration_formatted": "45m",
+      "planned_tss": 18,
+      "duration_hours": 0.67,
+      "duration_formatted": "40m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "- 45m 60-83% LTHR"
+      "description_preview": "Easy.\n- 40m 60-83% LTHR"
     },
     {
       "id": 169397508,
@@ -2834,12 +2874,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 33,
-    "success": 8,
-    "patternA": 8,
+    "attempted": 36,
+    "success": 7,
+    "patternA": 7,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 25
+    "bail_no_match": 29
   },
   "weekly_summary": {
     "total_training_hours": 0.82,
