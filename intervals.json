@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:33:26.039198",
+  "generated_at": "2026-12-29T22:51:37.707787",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -1572,6 +1572,64 @@
           "avg_hr": 146,
           "max_hr": 147,
           "avg_cadence": 83.0,
+          "zone": 1
+        }
+      ]
+    },
+    {
+      "activity_id": "i229545807",
+      "date": "2026-12-29",
+      "type": "Run",
+      "name": "Portland - Easy run 20 (return)",
+      "interval_summary": [
+        "1x 8m34s 119bpm",
+        "1x 10m3s 134bpm",
+        "1x 84s 134bpm",
+        "1x 1s 145bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "514s@119bpm85rpm",
+          "duration_secs": 514,
+          "avg_hr": 119,
+          "max_hr": 130,
+          "avg_cadence": 84.846306,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 118,
+          "max_hr": 118,
+          "avg_cadence": 83.0,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "603s@134bpm81rpm",
+          "duration_secs": 603,
+          "avg_hr": 134,
+          "max_hr": 156,
+          "avg_cadence": 80.537315,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "84s@134bpm81rpm",
+          "duration_secs": 84,
+          "avg_hr": 134,
+          "max_hr": 146,
+          "avg_cadence": 80.90476,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "1s@145bpm80rpm",
+          "duration_secs": 1,
+          "avg_hr": 145,
+          "max_hr": 145,
+          "avg_cadence": 80.0,
           "zone": 1
         }
       ]
