@@ -60,6 +60,12 @@
   "description": "Moved from Wednesday. Top of easy: HR 138-145, never above 145. Portland is at sea level: go by heart rate, not pace (it will feel quicker than home).\n\n- 40m 79-83% LTHR"
  },
  {
+  "date": "2026-12-29",
+  "type": "Run",
+  "name": "Easy run 20 (return)",
+  "description": "Return from shin splints: easy, flat, soft surface or treadmill. Shin pain up to 3/10 that settles by tomorrow is OK; sharper than that, or worse the next morning, stop and walk home.\n\n- 20m 60-83% LTHR"
+ },
+ {
   "date": "2026-12-30",
   "type": "Ride",
   "name": "Easy spin 45 (optional, after flying home)",
@@ -67,9 +73,9 @@
  },
  {
   "date": "2026-12-31",
-  "type": "Ride",
-  "name": "Easy spin 45 (Silverthorne)",
-  "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Replaces the aerobic run while running is paused.\n\n- 45m easy"
+  "type": "Run",
+  "name": "Easy run 25 (Silverthorne)",
+  "description": "Return from shin splints: easy, flat, soft surface or treadmill. Shin pain up to 3/10 that settles by tomorrow is OK; sharper than that, or worse the next morning, stop and walk home. ~9,000 ft: go by heart rate. Treadmill is fine.\n\n- 25m 60-83% LTHR"
  },
  {
   "date": "2027-01-01",
@@ -84,16 +90,28 @@
   "description": "Silverthorne is ~9,000 ft: go by heart rate and feel, not pace or power. Spin bike, easy, full conversation. Eat ~60 g carbs per hour. Running is paused for the shin.\n\n- 105m easy"
  },
  {
+  "date": "2027-01-02",
+  "type": "Run",
+  "name": "Brick run 10 (Silverthorne)",
+  "description": "Return from shin splints: easy, flat, soft surface or treadmill. Shin pain up to 3/10 that settles by tomorrow is OK; sharper than that, or worse the next morning, stop and walk home. Straight off the bike.\n\n- 10m 60-83% LTHR"
+ },
+ {
   "date": "2027-01-03",
   "type": "Ride",
   "name": "Easy ride 75 (home)",
   "description": "Replaces the long run while running is paused. Easy, full conversation.\n\n- 75m 55-70%"
  },
  {
+  "date": "2027-01-03",
+  "type": "Run",
+  "name": "Easy run 30",
+  "description": "Return from shin splints: easy, flat, soft surface or treadmill. Shin pain up to 3/10 that settles by tomorrow is OK; sharper than that, or worse the next morning, stop and walk home.\n\n- 30m 60-83% LTHR"
+ },
+ {
   "date": "2027-01-04",
   "type": "Run",
-  "name": "Threshold 5x3",
-  "description": "Threshold reps: comfortably hard, HR 160-167 by the end of each rep, never above 170. Treadmill guide ~8.2-8.5 mph at 2%.\n\nWarm up\n- 15m 60-83% LTHR\n\nMain set 5x\n- 3m 92-96% LTHR\n- 1m easy jog (5 mph)\n\nCool down\n- 10m 60-83% LTHR"
+  "name": "Easy run 30 (threshold returns Jan 11)",
+  "description": "Return from shin splints: easy, flat, soft surface or treadmill. Shin pain up to 3/10 that settles by tomorrow is OK; sharper than that, or worse the next morning, stop and walk home. No hard running this week while the shins settle.\n\n- 30m 60-83% LTHR"
  },
  {
   "date": "2027-01-05",
@@ -110,8 +128,8 @@
  {
   "date": "2027-01-07",
   "type": "Run",
-  "name": "Aerobic run 45",
-  "description": "Top of easy: HR 138-145, never above 145. Steady, conversational.\n\n- 45m 79-83% LTHR"
+  "name": "Aerobic run 35",
+  "description": "Top of easy: HR 138-145, never above 145. Return from shin splints: easy, flat, soft surface or treadmill. Shin pain up to 3/10 that settles by tomorrow is OK; sharper than that, or worse the next morning, stop and walk home.\n\n- 35m 79-83% LTHR"
  },
  {
   "date": "2027-01-09",
@@ -122,13 +140,13 @@
  {
   "date": "2027-01-09",
   "type": "Run",
-  "name": "Brick run 20",
-  "description": "- 20m 60-83% LTHR off the bike"
+  "name": "Brick run 15",
+  "description": "Off the bike, easy.\n\n- 15m 60-83% LTHR off the bike"
  },
  {
   "date": "2027-01-10",
   "type": "Run",
-  "name": "Long run 45",
-  "description": "- 45m 60-83% LTHR"
+  "name": "Long run 40",
+  "description": "Easy.\n\n- 40m 60-83% LTHR"
  }
 ]
