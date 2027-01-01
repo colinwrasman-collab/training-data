@@ -1,90 +1,10 @@
 {
-  "generated_at": "2026-12-31T20:40:12.459612",
+  "generated_at": "2027-01-01T01:41:09.335965",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i224153673",
-      "date": "2026-12-17",
-      "type": "VirtualRide",
-      "name": "Zwift - Tour Of Tewit Well in Yorkshire",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2714,
-          "avg_power": 140,
-          "max_power": 451,
-          "avg_hr": 127,
-          "max_hr": 143,
-          "avg_cadence": 82.04532,
-          "zone": 2,
-          "training_load": 39.96655,
-          "decoupling": 2.47314
-        }
-      ]
-    },
-    {
-      "activity_id": "i224278003",
-      "date": "2026-12-17",
-      "type": "VirtualRun",
-      "name": "Aerobic run 35",
-      "interval_summary": [
-        "1x 9m52s 108bpm",
-        "2x 9m45s 141bpm",
-        "1x 5m39s 145bpm",
-        "1x 1s 142bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "592s@108bpm78rpm",
-          "duration_secs": 592,
-          "avg_hr": 108,
-          "max_hr": 146,
-          "avg_cadence": 78.22128,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "585s@141bpm79rpm",
-          "duration_secs": 572,
-          "avg_hr": 140,
-          "max_hr": 147,
-          "avg_cadence": 79.2972,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "585s@141bpm79rpm",
-          "duration_secs": 598,
-          "avg_hr": 142,
-          "max_hr": 152,
-          "avg_cadence": 78.32609,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "339s@145bpm79rpm",
-          "duration_secs": 339,
-          "avg_hr": 145,
-          "max_hr": 151,
-          "avg_cadence": 78.65192,
-          "zone": 1
-        },
-        {
-          "type": "WORK",
-          "label": "1s@142bpm78rpm",
-          "duration_secs": 1,
-          "avg_hr": 142,
-          "max_hr": 142,
-          "avg_cadence": 78.0,
-          "zone": 1
-        }
-      ]
-    },
     {
       "activity_id": "i224595038",
       "date": "2026-12-18",
